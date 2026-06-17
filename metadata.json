@@ -1,0 +1,6 @@
+{
+  "name": "Jarvis",
+  "description": "Premium Android AI companion with persistent memory and full-duplex voice capabilities, powered by Groq.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
